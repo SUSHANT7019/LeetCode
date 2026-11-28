@@ -11,19 +11,13 @@
 class Solution {
 public:
     int getDecimalValue(ListNode* head) {
-        string s="";
+        int deci=0;
         while(head!=NULL){
-            s = s + to_string(head->val);
+           deci = deci*2 + head->val;
             head=head->next;
         }
-        int deci=0,base=1;
+     
 
-        for(int i=s.size()-1;i>=0;i--){
-            if(s[i] == '1'){
-                deci+=base;
-            }
-            base*=2;
-        }
         return deci;
     }
 };
