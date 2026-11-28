@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/SUSHANT7019/LeetCode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/SUSHANT7019/LeetCode/tree/master/0066-plus-one) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/SUSHANT7019/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/SUSHANT7019/LeetCode/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SUSHANT7019/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2396-strictly-palindromic-number](https://github.com/SUSHANT7019/LeetCode/tree/master/2396-strictly-palindromic-number) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/SUSHANT7019/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0817-linked-list-components](https://github.com/SUSHANT7019/LeetCode/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/SUSHANT7019/LeetCode/tree/master/0876-middle-of-the-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/SUSHANT7019/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Recursion
 |  |
 | ------- |
