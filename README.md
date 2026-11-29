@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/SUSHANT7019/LeetCode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/SUSHANT7019/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/SUSHANT7019/LeetCode/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/SUSHANT7019/LeetCode/tree/master/0217-contains-duplicate) |
 | [0817-linked-list-components](https://github.com/SUSHANT7019/LeetCode/tree/master/0817-linked-list-components) |
 | [0912-sort-an-array](https://github.com/SUSHANT7019/LeetCode/tree/master/0912-sort-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SUSHANT7019/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/SUSHANT7019/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/SUSHANT7019/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SUSHANT7019/LeetCode/tree/master/0242-valid-anagram) |
 | [0912-sort-an-array](https://github.com/SUSHANT7019/LeetCode/tree/master/0912-sort-an-array) |
 ## String
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/SUSHANT7019/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0217-contains-duplicate](https://github.com/SUSHANT7019/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SUSHANT7019/LeetCode/tree/master/0242-valid-anagram) |
 | [0817-linked-list-components](https://github.com/SUSHANT7019/LeetCode/tree/master/0817-linked-list-components) |
 | [3668-restore-finishing-order](https://github.com/SUSHANT7019/LeetCode/tree/master/3668-restore-finishing-order) |
