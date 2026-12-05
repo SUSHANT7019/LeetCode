@@ -1,10 +1,14 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        string s = to_string(x);
-        string s1=s;
-        reverse(s.begin(),s.end());
-    
-        return s1==s;
+        long long unsigned rev=0;
+        long long unsigned org = x,rem;
+        while(x>0){
+            rem = x%10;
+            rev=rev*10+rem;
+            x/=10;
+        }
+        return org==rev;
+
         }
 };
