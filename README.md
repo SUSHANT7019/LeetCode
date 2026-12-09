@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/SUSHANT7019/LeetCode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/SUSHANT7019/LeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/SUSHANT7019/LeetCode/tree/master/0066-plus-one) |
 | [0263-ugly-number](https://github.com/SUSHANT7019/LeetCode/tree/master/0263-ugly-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/SUSHANT7019/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/SUSHANT7019/LeetCode/tree/master/0013-roman-to-integer) |
 | [0242-valid-anagram](https://github.com/SUSHANT7019/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SUSHANT7019/LeetCode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/SUSHANT7019/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/SUSHANT7019/LeetCode/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/SUSHANT7019/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/SUSHANT7019/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/SUSHANT7019/LeetCode/tree/master/0217-contains-duplicate) |
