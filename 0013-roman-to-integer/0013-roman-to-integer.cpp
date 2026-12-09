@@ -9,10 +9,10 @@ public:
             {'C',100},
             {'D',500},
             {'M',1000}};
-            int ans = 0;
-            for(int i = 0; i < s.size(); i++) 
+            int ans = 0,n=s.size();
+            for(int i = 0; i < n; i++) 
             {
-                if(i+1<s.size() && values[s[i]]<values[s[i+1]])
+                if(i+1<n && values[s[i]]<values[s[i+1]])
                 ans-=values[s[i]];
                 else
                 ans+=values[s[i]];
