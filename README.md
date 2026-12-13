@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/SUSHANT7019/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/SUSHANT7019/LeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/SUSHANT7019/LeetCode/tree/master/0066-plus-one) |
+| [0258-add-digits](https://github.com/SUSHANT7019/LeetCode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/SUSHANT7019/LeetCode/tree/master/0263-ugly-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/SUSHANT7019/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/SUSHANT7019/LeetCode/tree/master/1317-convert-integer-to-the-sum-of-two-no-zero-integers) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/SUSHANT7019/LeetCode/tree/master/0258-add-digits) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/SUSHANT7019/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1920-build-array-from-permutation](https://github.com/SUSHANT7019/LeetCode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/SUSHANT7019/LeetCode/tree/master/1929-concatenation-of-array) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/SUSHANT7019/LeetCode/tree/master/0258-add-digits) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SUSHANT7019/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Stack
 |  |
