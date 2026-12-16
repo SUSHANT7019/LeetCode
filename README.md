@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/SUSHANT7019/LeetCode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/SUSHANT7019/LeetCode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/SUSHANT7019/LeetCode/tree/master/0066-plus-one) |
+| [0231-power-of-two](https://github.com/SUSHANT7019/LeetCode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/SUSHANT7019/LeetCode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/SUSHANT7019/LeetCode/tree/master/0263-ugly-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/SUSHANT7019/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/SUSHANT7019/LeetCode/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/SUSHANT7019/LeetCode/tree/master/0231-power-of-two) |
 | [1486-xor-operation-in-an-array](https://github.com/SUSHANT7019/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 ## Linked List
 |  |
@@ -89,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/SUSHANT7019/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0203-remove-linked-list-elements](https://github.com/SUSHANT7019/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/SUSHANT7019/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/SUSHANT7019/LeetCode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/SUSHANT7019/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/SUSHANT7019/LeetCode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Two Pointers
