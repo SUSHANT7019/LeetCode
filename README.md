@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/SUSHANT7019/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/SUSHANT7019/LeetCode/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/SUSHANT7019/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/SUSHANT7019/LeetCode/tree/master/0100-same-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/SUSHANT7019/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Search Tree
@@ -284,11 +286,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/SUSHANT7019/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/SUSHANT7019/LeetCode/tree/master/0100-same-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/SUSHANT7019/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/SUSHANT7019/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/SUSHANT7019/LeetCode/tree/master/0100-same-tree) |
 ## Breadth-First Search
 |  |
